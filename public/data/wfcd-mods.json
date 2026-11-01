@@ -459,17 +459,17 @@
     "levelStats": [
       {
         "stats": [
-          "Enemies explode on death, dealing 75 <DT_CORROSIVE_COLOR>Corrosive Damage (+8% Enemy Max Health) in a 2.5m radius."
+          "Enemies explode on death, dealing 75 <DT_CORROSIVE_COLOR>Corrosive Damage (+8% Enemy Max Health) in a 10m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 150 <DT_CORROSIVE_COLOR>Corrosive Damage (+15% Enemy Max Health) in a 5m radius."
+          "Enemies explode on death, dealing 150 <DT_CORROSIVE_COLOR>Corrosive Damage (+15% Enemy Max Health) in a 10m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 225 <DT_CORROSIVE_COLOR>Corrosive Damage (+23% Enemy Max Health) in a 7.5m radius."
+          "Enemies explode on death, dealing 225 <DT_CORROSIVE_COLOR>Corrosive Damage (+23% Enemy Max Health) in a 10m radius."
         ]
       },
       {
@@ -479,12 +479,12 @@
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 375 <DT_CORROSIVE_COLOR>Corrosive Damage (+38% Enemy Max Health) in a 12.5m radius."
+          "Enemies explode on death, dealing 375 <DT_CORROSIVE_COLOR>Corrosive Damage (+38% Enemy Max Health) in a 10m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 450 <DT_CORROSIVE_COLOR>Corrosive Damage (+45% Enemy Max Health) in a 15m radius."
+          "Enemies explode on death, dealing 450 <DT_CORROSIVE_COLOR>Corrosive Damage (+45% Enemy Max Health) in a 10m radius."
         ]
       }
     ],
@@ -493,7 +493,7 @@
     "transmutable": false,
     "masterable": false,
     "wikiaUrl": "https://wiki.warframe.com/w/Acid_Shells",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/AcidShellsMod.png?3efa6",
+    "wikiaThumbnail": "https://wiki.warframe.com/images/AcidShellsMod.png?e4dee",
     "category": "Mods",
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -1318,8 +1318,8 @@
       {
         "location": "Jupiter/Ganymede (Disruption), Rotation C",
         "type": "Aero Agility",
-        "chance": 10,
-        "rarity": "Uncommon"
+        "chance": 9.52,
+        "rarity": "Rare"
       }
     ],
     "introduced": {
@@ -2614,32 +2614,38 @@
     "levelStats": [
       {
         "stats": [
-          "+2.5s Combo Duration\\n+8% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>\\nMelee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in 2.5m"
+          "+2.5s Combo Duration\\n+8% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
+          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
-          "+5s Combo Duration\\n+15% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>\\nMelee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in 5m"
+          "+5s Combo Duration\\n+15% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
+          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
-          "+7.5s Combo Duration\\n+23% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>\\nMelee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in 7.5m"
+          "+7.5s Combo Duration\\n+23% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
+          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
-          "+10s Combo Duration\\n+30% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>\\nMelee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in 10m"
+          "+10s Combo Duration\\n+30% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
+          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
-          "+12.5s Combo Duration\\n+38% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>\\nMelee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in 12.5m"
+          "+12.5s Combo Duration\\n+38% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
+          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
         ]
       },
       {
         "stats": [
-          "+15s Combo Duration\\n+45% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>\\nMelee kills <DT_EXPLOSION_COLOR>Blast and stagger enemies in 15m"
+          "+15s Combo Duration\\n+45% Fire Rate for Secondary Weapons\\n<LINE_SEPARATOR>",
+          "Melee kills <DT_EXPLOSION_COLOR> Blast and stagger enemies in 15m"
         ]
       }
     ],
@@ -3468,7 +3474,7 @@
     "type": "Warframe Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Ambush\n",
+        "location": "Cephalon Simaris",
         "type": "Ambush",
         "chance": 100,
         "rarity": "Common"
@@ -7372,6 +7378,14 @@
     "baseDrain": 9,
     "fusionLimit": 0,
     "type": "Arch-Gun Riven Mod",
+    "drops": [
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Archgun Riven Mod",
+        "chance": 1.22,
+        "rarity": "Rare"
+      }
+    ],
     "introduced": {
       "name": "Update 24.8",
       "url": "https://wiki.warframe.com/w/Update_24%23Update_24.8",
@@ -7399,6 +7413,14 @@
     "fusionLimit": 5,
     "compatName": "Archgun",
     "type": "Arch-Gun Riven Mod",
+    "drops": [
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Archgun Riven Mod",
+        "chance": 1.22,
+        "rarity": "Rare"
+      }
+    ],
     "introduced": {
       "name": "Update 24.8",
       "url": "https://wiki.warframe.com/w/Update_24%23Update_24.8",
@@ -8635,6 +8657,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Arrow Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Arrow Mutation",
         "chance": 3.76,
@@ -8806,12 +8834,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Arrow Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Arrow Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -8894,6 +8916,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Arrow Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Arrow Mutation",
         "chance": 3.76,
@@ -9065,12 +9093,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Arrow Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Arrow Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -9153,6 +9175,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Arrow Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Arrow Mutation",
         "chance": 3.76,
@@ -9324,12 +9352,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Arrow Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Arrow Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -10000,7 +10022,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Cephalon Simaris, Astral Autopsy\n",
+        "location": "Cephalon Simaris",
         "type": "Astral Autopsy",
         "chance": 100,
         "rarity": "Common"
@@ -18919,7 +18941,7 @@
     "type": "Companion Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Botanist\n",
+        "location": "Cephalon Simaris",
         "type": "Botanist",
         "chance": 100,
         "rarity": "Common"
@@ -19048,22 +19070,22 @@
     "levelStats": [
       {
         "stats": [
-          "On Headshot:\\n+25% Ammo Efficiency for 0.125s"
+          "On Headshot:\\n10% chance for Infinite Ammo for 0.5s"
         ]
       },
       {
         "stats": [
-          "On Headshot:\\n+50% Ammo Efficiency for 0.25s"
+          "On Headshot:\\n20% chance for Infinite Ammo for 1s"
         ]
       },
       {
         "stats": [
-          "On Headshot:\\n+75% Ammo Efficiency for 0.375s"
+          "On Headshot:\\n30% chance for Infinite Ammo for 2s"
         ]
       },
       {
         "stats": [
-          "On Headshot:\\n+100% Ammo Efficiency for 0.5s"
+          "On Headshot:\\n40% chance for Infinite Ammo for 2s"
         ]
       }
     ],
@@ -19072,7 +19094,7 @@
     "transmutable": false,
     "masterable": false,
     "wikiaUrl": "https://wiki.warframe.com/w/Brain_Storm",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/BrainStormMod.png?430cd",
+    "wikiaThumbnail": "https://wiki.warframe.com/images/BrainStormMod.png?e4dee",
     "category": "Mods",
     "rarity": "Rare",
     "polarity": "madurai",
@@ -27835,7 +27857,13 @@
     "type": "Companion Weapon Riven Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Companion Weapon Riven Mod\n",
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Companion Weapon Riven Mod",
+        "chance": 1.22,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Cephalon Simaris",
         "type": "Companion Weapon Riven Mod",
         "chance": 100,
         "rarity": "Common"
@@ -37676,6 +37704,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Deep Freeze",
         "chance": 6.25,
@@ -37683,6 +37723,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Deep Freeze",
         "chance": 6.25,
         "rarity": "Rare"
@@ -37700,63 +37764,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -37961,6 +37989,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Deep Freeze",
         "chance": 6.25,
@@ -37968,6 +38008,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Deep Freeze",
         "chance": 6.25,
         "rarity": "Rare"
@@ -37985,63 +38049,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -38220,6 +38248,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Deep Freeze",
         "chance": 6.25,
@@ -38227,6 +38267,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Deep Freeze",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Deep Freeze",
         "chance": 6.25,
         "rarity": "Rare"
@@ -38244,63 +38308,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Deep Freeze",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Deep Freeze",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -38983,7 +39011,7 @@
     "type": "Companion Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Detect Vulnerability\n",
+        "location": "Cephalon Simaris",
         "type": "Detect Vulnerability",
         "chance": 100,
         "rarity": "Common"
@@ -45636,7 +45664,7 @@
     "type": "Warframe Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Energy Conversion\n",
+        "location": "Cephalon Simaris",
         "type": "Energy Conversion",
         "chance": 100,
         "rarity": "Common"
@@ -45753,7 +45781,7 @@
     "type": "Companion Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Energy Generator\n",
+        "location": "Cephalon Simaris",
         "type": "Energy Generator",
         "chance": 100,
         "rarity": "Common"
@@ -46839,7 +46867,7 @@
         "stats": [
           "Lethal ground attacks cause enemies to explode dealing +250",
           "(+5% Enemy Max Health) <DT_EXPLOSION_COLOR>Blast Damage",
-          "in a +2.5m radius.",
+          "in a 10m radius.",
           "+0.3 'Entropy'"
         ]
       },
@@ -46847,7 +46875,7 @@
         "stats": [
           "Lethal ground attacks cause enemies to explode dealing +500",
           "(+10% Enemy Max Health) <DT_EXPLOSION_COLOR>Blast Damage",
-          "in a +5m radius.",
+          "in a 10m radius.",
           "+0.5 'Entropy'"
         ]
       },
@@ -46855,7 +46883,7 @@
         "stats": [
           "Lethal ground attacks cause enemies to explode dealing +750",
           "(+15% Enemy Max Health) <DT_EXPLOSION_COLOR>Blast Damage",
-          "in a +7.5m radius.",
+          "in a 10m radius.",
           "+0.8 'Entropy'"
         ]
       },
@@ -46863,7 +46891,7 @@
         "stats": [
           "Lethal ground attacks cause enemies to explode dealing +1,000",
           "(+20% Enemy Max Health) <DT_EXPLOSION_COLOR>Blast Damage",
-          "in a +10m radius.",
+          "in a 10m radius.",
           "+1 'Entropy'"
         ]
       }
@@ -59037,12 +59065,6 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Lua/Circulus (Survival), Rotation C",
-        "type": "Primary Frostbite",
-        "chance": 10.2,
-        "rarity": "Uncommon"
-      },
-      {
         "location": "Nokko: Corporate Restructuring Rewards, Rotation B",
         "type": "Primary Frostbite",
         "chance": 4,
@@ -59136,6 +59158,12 @@
         "location": "Uranus/Rosalind (Spy), Rotation C",
         "type": "Frostbite",
         "chance": 8.6,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/Circulus (Survival), Rotation C",
+        "type": "Primary Frostbite",
+        "chance": 9.62,
         "rarity": "Rare"
       }
     ],
@@ -70580,7 +70608,7 @@
     "type": "Warframe Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Health Conversion\n",
+        "location": "Cephalon Simaris",
         "type": "Health Conversion",
         "chance": 100,
         "rarity": "Common"
@@ -70649,7 +70677,7 @@
     "type": "Warframe Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Health Conversion\n",
+        "location": "Cephalon Simaris",
         "type": "Health Conversion",
         "chance": 100,
         "rarity": "Common"
@@ -73026,6 +73054,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.25,
@@ -73033,6 +73073,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.25,
         "rarity": "Rare"
@@ -73050,19 +73114,31 @@
         "rarity": "Rare"
       },
       {
+        "location": "Sedna/Hydron (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Bianca (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Miranda (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Stephano (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Eris/Hymeno (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73080,19 +73156,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Kuva Fortress/Taveuni (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73116,19 +73180,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Pluto/Hieracon (Excavation), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73141,12 +73193,6 @@
       },
       {
         "location": "Sedna/Amarna (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73176,19 +73222,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Bianca (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Uranus/Cupid (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73200,9 +73234,9 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Stephano (Defense), Rotation B",
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hell's Chamber",
-        "chance": 6.67,
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -73255,12 +73289,6 @@
       },
       {
         "location": "Earth/Lith (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 7.69,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hell's Chamber",
         "chance": 7.69,
         "rarity": "Rare"
@@ -73587,6 +73615,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.25,
@@ -73594,6 +73634,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.25,
         "rarity": "Rare"
@@ -73611,19 +73675,31 @@
         "rarity": "Rare"
       },
       {
+        "location": "Sedna/Hydron (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Bianca (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Miranda (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Stephano (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Eris/Hymeno (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73641,19 +73717,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Kuva Fortress/Taveuni (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73677,19 +73741,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Pluto/Hieracon (Excavation), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73702,12 +73754,6 @@
       },
       {
         "location": "Sedna/Amarna (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73737,19 +73783,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Bianca (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Uranus/Cupid (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -73761,9 +73795,9 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Stephano (Defense), Rotation B",
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hell's Chamber",
-        "chance": 6.67,
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -73816,12 +73850,6 @@
       },
       {
         "location": "Earth/Lith (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 7.69,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hell's Chamber",
         "chance": 7.69,
         "rarity": "Rare"
@@ -74122,6 +74150,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.25,
@@ -74129,6 +74169,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.25,
         "rarity": "Rare"
@@ -74146,19 +74210,31 @@
         "rarity": "Rare"
       },
       {
+        "location": "Sedna/Hydron (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Bianca (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Miranda (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Stephano (Defense), Rotation B",
+        "type": "Hell's Chamber",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Eris/Hymeno (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -74176,19 +74252,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Kuva Fortress/Taveuni (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -74212,19 +74276,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Pluto/Hieracon (Excavation), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -74237,12 +74289,6 @@
       },
       {
         "location": "Sedna/Amarna (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -74272,19 +74318,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Bianca (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Uranus/Cupid (Survival), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Hell's Chamber",
         "chance": 6.67,
         "rarity": "Rare"
@@ -74296,9 +74330,9 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Stephano (Defense), Rotation B",
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hell's Chamber",
-        "chance": 6.67,
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -74351,12 +74385,6 @@
       },
       {
         "location": "Earth/Lith (Defense), Rotation B",
-        "type": "Hell's Chamber",
-        "chance": 7.69,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hell's Chamber",
         "chance": 7.69,
         "rarity": "Rare"
@@ -76211,6 +76239,66 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Sedna/Hydron (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Bianca (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Miranda (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Stephano (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -76218,18 +76306,6 @@
       },
       {
         "location": "Eris/Hymeno (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -76277,19 +76353,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Kuva Fortress/Taveuni (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -76319,12 +76383,6 @@
         "rarity": "Rare"
       },
       {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Phobos/Zeugma (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -76332,12 +76390,6 @@
       },
       {
         "location": "Pluto/Hieracon (Excavation), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -76367,12 +76419,6 @@
         "rarity": "Rare"
       },
       {
-        "location": "Sedna/Hydron (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Scylla (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -76397,19 +76443,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Bianca (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Uranus/Cupid (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -76421,9 +76455,9 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Stephano (Defense), Rotation B",
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hornet Strike",
-        "chance": 6.67,
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -76488,12 +76522,6 @@
       },
       {
         "location": "Earth/Tikal (Excavation), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 7.69,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hornet Strike",
         "chance": 7.69,
         "rarity": "Rare"
@@ -76867,6 +76895,66 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Sedna/Hydron (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Bianca (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Miranda (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Stephano (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -76874,18 +76962,6 @@
       },
       {
         "location": "Eris/Hymeno (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -76933,19 +77009,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Kuva Fortress/Taveuni (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -76975,12 +77039,6 @@
         "rarity": "Rare"
       },
       {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Phobos/Zeugma (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -76988,12 +77046,6 @@
       },
       {
         "location": "Pluto/Hieracon (Excavation), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -77023,12 +77075,6 @@
         "rarity": "Rare"
       },
       {
-        "location": "Sedna/Hydron (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Scylla (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -77053,19 +77099,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Bianca (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Uranus/Cupid (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -77077,9 +77111,9 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Stephano (Defense), Rotation B",
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hornet Strike",
-        "chance": 6.67,
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -77144,12 +77178,6 @@
       },
       {
         "location": "Earth/Tikal (Excavation), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 7.69,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hornet Strike",
         "chance": 7.69,
         "rarity": "Rare"
@@ -77547,6 +77575,66 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Sedna/Hydron (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Bianca (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Miranda (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Uranus/Stephano (Defense), Rotation B",
+        "type": "Hornet Strike",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -77554,18 +77642,6 @@
       },
       {
         "location": "Eris/Hymeno (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -77613,19 +77689,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Kuva Fortress/Taveuni (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -77655,12 +77719,6 @@
         "rarity": "Rare"
       },
       {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Phobos/Zeugma (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -77668,12 +77726,6 @@
       },
       {
         "location": "Pluto/Hieracon (Excavation), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -77703,12 +77755,6 @@
         "rarity": "Rare"
       },
       {
-        "location": "Sedna/Hydron (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Scylla (Survival), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
@@ -77733,19 +77779,7 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Bianca (Defense), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Uranus/Cupid (Survival), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Hornet Strike",
         "chance": 6.67,
         "rarity": "Rare"
@@ -77757,9 +77791,9 @@
         "rarity": "Rare"
       },
       {
-        "location": "Uranus/Stephano (Defense), Rotation B",
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hornet Strike",
-        "chance": 6.67,
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -77824,12 +77858,6 @@
       },
       {
         "location": "Earth/Tikal (Excavation), Rotation B",
-        "type": "Hornet Strike",
-        "chance": 7.69,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
         "type": "Hornet Strike",
         "chance": 7.69,
         "rarity": "Rare"
@@ -93092,6 +93120,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Zabala (Survival), Rotation C",
+        "type": "Life Strike",
+        "chance": 11.11,
+        "rarity": "Uncommon"
+      },
+      {
         "location": "Neptune/Kelashin (Survival), Rotation C",
         "type": "Life Strike",
         "chance": 11.28,
@@ -93110,15 +93144,9 @@
         "rarity": "Uncommon"
       },
       {
-        "location": "Eris/Zabala (Survival), Rotation C",
-        "type": "Life Strike",
-        "chance": 12.5,
-        "rarity": "Uncommon"
-      },
-      {
         "location": "Neptune/Yursa (Defection), Rotation C",
         "type": "Life Strike",
-        "chance": 15,
+        "chance": 13.64,
         "rarity": "Uncommon"
       }
     ],
@@ -95058,7 +95086,7 @@
     "type": "Companion Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Looter\n",
+        "location": "Cephalon Simaris",
         "type": "Looter",
         "chance": 100,
         "rarity": "Common"
@@ -95637,7 +95665,7 @@
     "type": "Transmutation Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Madurai Transmute Core\n",
+        "location": "Cephalon Simaris",
         "type": "Madurai Transmute Core",
         "chance": 100,
         "rarity": "Common"
@@ -104105,6 +104133,18 @@
         "rarity": "Legendary"
       },
       {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Melee Riven Mod",
+        "chance": 10.5,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Melee Riven Mod",
+        "chance": 11.81,
+        "rarity": "Uncommon"
+      },
+      {
         "location": "Duviri/Endless: Tier 6 (Hard)",
         "type": "Melee Riven Mod",
         "chance": 11.9,
@@ -104171,6 +104211,18 @@
         "type": "Melee Riven Mod",
         "chance": 0.95,
         "rarity": "Legendary"
+      },
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Melee Riven Mod",
+        "chance": 10.5,
+        "rarity": "Uncommon"
+      },
+      {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Melee Riven Mod",
+        "chance": 11.81,
+        "rarity": "Uncommon"
       },
       {
         "location": "Duviri/Endless: Tier 6 (Hard)",
@@ -110040,8 +110092,8 @@
       {
         "location": "Jupiter/Ganymede (Disruption), Rotation C",
         "type": "Motus Setup",
-        "chance": 10,
-        "rarity": "Uncommon"
+        "chance": 9.52,
+        "rarity": "Rare"
       }
     ],
     "introduced": {
@@ -110795,7 +110847,7 @@
     "type": "Transmutation Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Naramon Transmute Core\n",
+        "location": "Cephalon Simaris",
         "type": "Naramon Transmute Core",
         "chance": 100,
         "rarity": "Common"
@@ -113878,7 +113930,7 @@
     "type": "Companion Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Negate\n",
+        "location": "Cephalon Simaris",
         "type": "Negate",
         "chance": 100,
         "rarity": "Common"
@@ -118470,6 +118522,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "North Wind",
         "chance": 6.25,
@@ -118477,6 +118541,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "North Wind",
         "chance": 6.25,
         "rarity": "Rare"
@@ -118494,63 +118582,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -119313,6 +119365,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "North Wind",
         "chance": 6.25,
@@ -119320,6 +119384,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "North Wind",
         "chance": 6.25,
         "rarity": "Rare"
@@ -119337,63 +119425,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -120130,6 +120182,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "North Wind",
         "chance": 6.25,
@@ -120137,6 +120201,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "North Wind",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "North Wind",
         "chance": 6.25,
         "rarity": "Rare"
@@ -120154,63 +120242,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "North Wind",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "North Wind",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -128676,6 +128728,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Pistol Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Pistol Ammo Mutation",
         "chance": 3.76,
@@ -128847,12 +128905,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Pistol Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Pistol Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -128929,6 +128981,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Pistol Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Pistol Ammo Mutation",
         "chance": 3.76,
@@ -129100,12 +129158,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Pistol Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Pistol Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -130365,6 +130417,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Pistol Riven Mod",
+        "chance": 8.44,
+        "rarity": "Rare"
+      },
+      {
         "location": "Duviri/Endless: Tier 6 (Hard)",
         "type": "Pistol Riven Mod",
         "chance": 8.5,
@@ -130374,6 +130432,12 @@
         "location": "Duviri/Endless: Tier 7 (Hard)",
         "type": "Pistol Riven Mod",
         "chance": 8.5,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Pistol Riven Mod",
+        "chance": 8.75,
         "rarity": "Rare"
       }
     ],
@@ -130430,6 +130494,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Pistol Riven Mod",
+        "chance": 8.44,
+        "rarity": "Rare"
+      },
+      {
         "location": "Duviri/Endless: Tier 6 (Hard)",
         "type": "Pistol Riven Mod",
         "chance": 8.5,
@@ -130439,6 +130509,12 @@
         "location": "Duviri/Endless: Tier 7 (Hard)",
         "type": "Pistol Riven Mod",
         "chance": 8.5,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Pistol Riven Mod",
+        "chance": 8.75,
         "rarity": "Rare"
       }
     ],
@@ -143731,19 +143807,7 @@
     "baseDrain": 4,
     "fusionLimit": 10,
     "compatName": "WARFRAME",
-    "type": "Warframe Mod",
-    "introduced": {
-      "name": "TBA",
-      "url": "https://wiki.warframe.com/w/Upcoming_Features",
-      "aliases": [
-        "TBA",
-        "999",
-        "999.0",
-        "999.0.0"
-      ],
-      "parent": "0.0",
-      "date": "0000-00-00"
-    }
+    "type": "Warframe Mod"
   },
   {
     "uniqueName": "/Lotus/Upgrades/Mods/Warframe/Expert/AvatarKnockdownResistanceModExpert",
@@ -145456,8 +145520,8 @@
       {
         "location": "Jupiter/Ganymede (Disruption), Rotation C",
         "type": "Proton Snap",
-        "chance": 10,
-        "rarity": "Uncommon"
+        "chance": 9.52,
+        "rarity": "Rare"
       }
     ],
     "introduced": {
@@ -153021,7 +153085,7 @@
     "type": "Companion Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Reawaken\n",
+        "location": "Cephalon Simaris",
         "type": "Reawaken",
         "chance": 100,
         "rarity": "Common"
@@ -155728,6 +155792,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
@@ -155735,6 +155811,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
         "rarity": "Rare"
@@ -155752,63 +155852,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -156522,6 +156586,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
@@ -156529,6 +156605,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
         "rarity": "Rare"
@@ -156546,63 +156646,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -157291,6 +157355,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
@@ -157298,6 +157374,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
         "rarity": "Rare"
@@ -157315,63 +157415,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -158060,6 +158124,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "Eris/Ixodes (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Kala-Azar (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
         "location": "Europa/Paimon (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
@@ -158067,6 +158143,30 @@
       },
       {
         "location": "Jupiter/Io (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Lua/StöFler (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Neptune/Proteus (Defense), Rotation B",
+        "type": "Reflex Coil",
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Reflex Coil",
         "chance": 6.25,
         "rarity": "Rare"
@@ -158084,63 +158184,27 @@
         "rarity": "Rare"
       },
       {
-        "location": "Eris/Ixodes (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Kala-Azar (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Lua/StöFler (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Neptune/Proteus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Pluto/Outer Terminus (Defense), Rotation B",
-        "type": "Reflex Coil",
-        "chance": 6.67,
-        "rarity": "Rare"
-      },
-      {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Reflex Coil",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -161190,6 +161254,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Rifle Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Rifle Ammo Mutation",
         "chance": 3.76,
@@ -161361,12 +161431,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Rifle Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Rifle Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -161443,6 +161507,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Rifle Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Rifle Ammo Mutation",
         "chance": 3.76,
@@ -161614,12 +161684,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Rifle Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Rifle Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -162327,6 +162391,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Rifle Riven Mod",
+        "chance": 8.44,
+        "rarity": "Rare"
+      },
+      {
         "location": "Duviri/Endless: Tier 6 (Hard)",
         "type": "Rifle Riven Mod",
         "chance": 8.5,
@@ -162336,6 +162406,12 @@
         "location": "Duviri/Endless: Tier 7 (Hard)",
         "type": "Rifle Riven Mod",
         "chance": 8.5,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Rifle Riven Mod",
+        "chance": 8.75,
         "rarity": "Rare"
       }
     ],
@@ -162392,6 +162468,12 @@
         "rarity": "Rare"
       },
       {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Rifle Riven Mod",
+        "chance": 8.44,
+        "rarity": "Rare"
+      },
+      {
         "location": "Duviri/Endless: Tier 6 (Hard)",
         "type": "Rifle Riven Mod",
         "chance": 8.5,
@@ -162401,6 +162483,12 @@
         "location": "Duviri/Endless: Tier 7 (Hard)",
         "type": "Rifle Riven Mod",
         "chance": 8.5,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Rifle Riven Mod",
+        "chance": 8.75,
         "rarity": "Rare"
       }
     ],
@@ -166545,7 +166633,7 @@
         "rarity": "Legendary"
       },
       {
-        "location": "Cephalon Simaris, Sanctuary Conduit Scene\n",
+        "location": "Cephalon Simaris",
         "type": "Sanctuary Conduit Scene",
         "chance": 100,
         "rarity": "Common"
@@ -176586,61 +176674,61 @@
       {
         "location": "Eris/Ixodes (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Neptune/Proteus (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -177357,61 +177445,61 @@
       {
         "location": "Eris/Ixodes (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Neptune/Proteus (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -178102,61 +178190,61 @@
       {
         "location": "Eris/Ixodes (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Neptune/Proteus (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Shocking Touch",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
@@ -178415,6 +178503,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Shotgun Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Shotgun Ammo Mutation",
         "chance": 3.76,
@@ -178586,12 +178680,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Shotgun Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Shotgun Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -178674,6 +178762,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Shotgun Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Shotgun Ammo Mutation",
         "chance": 3.76,
@@ -178845,12 +178939,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Shotgun Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Shotgun Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -179745,6 +179833,18 @@
         "rarity": "Rare"
       },
       {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Shotgun Riven Mod",
+        "chance": 4.55,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Shotgun Riven Mod",
+        "chance": 5.06,
+        "rarity": "Rare"
+      },
+      {
         "location": "The Descendia: Uncommon Rewards (Steel Path)",
         "type": "Shotgun Riven Mod",
         "chance": 7.14,
@@ -179807,6 +179907,18 @@
         "location": "Duviri/Endless: Tier 7 (Hard)",
         "type": "Shotgun Riven Mod",
         "chance": 2.7,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Crested Frozen Chests, Rotation A",
+        "type": "Shotgun Riven Mod",
+        "chance": 4.55,
+        "rarity": "Rare"
+      },
+      {
+        "location": "The Icebind: Frozen Chests, Rotation A",
+        "type": "Shotgun Riven Mod",
+        "chance": 5.06,
         "rarity": "Rare"
       },
       {
@@ -183228,22 +183340,22 @@
     "levelStats": [
       {
         "stats": [
-          "On Headshot:\\n+25% Ammo Efficiency for 0.5s"
+          "On Headshot:\\n10% chance for Infinite Ammo for 0.5s"
         ]
       },
       {
         "stats": [
-          "On Headshot:\\n+50% Ammo Efficiency for 1s"
+          "On Headshot:\\n20% chance for Infinite Ammo for 1s"
         ]
       },
       {
         "stats": [
-          "On Headshot:\\n+75% Ammo Efficiency for 2s"
+          "On Headshot:\\n30% chance for Infinite Ammo for 2s"
         ]
       },
       {
         "stats": [
-          "On Headshot:\\n+100% Ammo Efficiency for 2s"
+          "On Headshot:\\n40% chance for Infinite Ammo for 2s"
         ]
       }
     ],
@@ -183252,7 +183364,7 @@
     "transmutable": false,
     "masterable": false,
     "wikiaUrl": "https://wiki.warframe.com/w/Skull_Shots",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/SkullShotsMod.png?ceb68",
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SkullShotsMod.png?e4dee",
     "category": "Mods",
     "rarity": "Rare",
     "polarity": "madurai",
@@ -185478,6 +185590,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Sniper Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Sniper Ammo Mutation",
         "chance": 3.76,
@@ -185649,12 +185767,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Sniper Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Sniper Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -185737,6 +185849,12 @@
         "rarity": "Uncommon"
       },
       {
+        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
+        "type": "Sniper Ammo Mutation",
+        "chance": 3.7,
+        "rarity": "Rare"
+      },
+      {
         "location": "Ceres/Draco (Survival), Rotation C",
         "type": "Sniper Ammo Mutation",
         "chance": 3.76,
@@ -185908,12 +186026,6 @@
         "location": "Venus/V Prime (Survival), Rotation C",
         "type": "Sniper Ammo Mutation",
         "chance": 3.76,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "type": "Sniper Ammo Mutation",
-        "chance": 4,
         "rarity": "Rare"
       }
     ],
@@ -186399,6 +186511,20 @@
     "fusionLimit": 3,
     "compatName": "Banshee",
     "type": "Warframe Mod",
+    "drops": [
+      {
+        "location": "Cephalon Suda, Genius",
+        "type": "Sonic Siphon (Banshee)",
+        "chance": 100,
+        "rarity": "Common"
+      },
+      {
+        "location": "The Perrin Sequence, Partner",
+        "type": "Sonic Siphon (Banshee)",
+        "chance": 100,
+        "rarity": "Common"
+      }
+    ],
     "introduced": {
       "name": "Update 44.0",
       "url": "https://wiki.warframe.com/w/Update_44%3A_Iceblade_of_Narin",
@@ -195176,61 +195302,67 @@
       {
         "location": "Eris/Ixodes (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Neptune/Proteus (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
+        "type": "Streamline",
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -195249,12 +195381,6 @@
         "location": "Earth/Cetus (Level 5 - 15 Cetus Bounty), Rotation A",
         "type": "Streamline",
         "chance": 7.52,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
-        "type": "Streamline",
-        "chance": 7.69,
         "rarity": "Rare"
       },
       {
@@ -195660,61 +195786,67 @@
       {
         "location": "Eris/Ixodes (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Eris/Kala-Azar (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Kuva Fortress/Nabuk (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Lua/StöFler (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Neptune/Proteus (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Pluto/Outer Terminus (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Sedna/Hydron (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Bianca (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Miranda (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
         "rarity": "Rare"
       },
       {
         "location": "Uranus/Stephano (Defense), Rotation B",
         "type": "Streamline",
-        "chance": 6.67,
+        "chance": 6.25,
+        "rarity": "Rare"
+      },
+      {
+        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
+        "type": "Streamline",
+        "chance": 7.14,
         "rarity": "Rare"
       },
       {
@@ -195733,12 +195865,6 @@
         "location": "Earth/Cetus (Level 5 - 15 Cetus Bounty), Rotation A",
         "type": "Streamline",
         "chance": 7.52,
-        "rarity": "Rare"
-      },
-      {
-        "location": "Eris/Oestrus (Infested Salvage), Rotation B",
-        "type": "Streamline",
-        "chance": 7.69,
         "rarity": "Rare"
       },
       {
@@ -206587,17 +206713,17 @@
     "levelStats": [
       {
         "stats": [
-          "Enemies explode on death, dealing 20 <DT_MAGNETIC_COLOR>Magnetic Damage (+10% Enemy Max Health) in a 1.5m radius."
+          "Enemies explode on death, dealing 20 <DT_MAGNETIC_COLOR>Magnetic Damage (+10% Enemy Max Health) in a 6m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 40 <DT_MAGNETIC_COLOR>Magnetic Damage (+20% Enemy Max Health) in a 3m radius."
+          "Enemies explode on death, dealing 40 <DT_MAGNETIC_COLOR>Magnetic Damage (+20% Enemy Max Health) in a 6m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 60 <DT_MAGNETIC_COLOR>Magnetic Damage (+30% Enemy Max Health) in a 4.5m radius."
+          "Enemies explode on death, dealing 60 <DT_MAGNETIC_COLOR>Magnetic Damage (+30% Enemy Max Health) in a 6m radius."
         ]
       },
       {
@@ -209690,20 +209816,20 @@
     "type": "Transmutation Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Madurai Transmute Core\n",
+        "location": "Cephalon Simaris",
         "type": "Madurai Transmute Core",
         "chance": 100,
         "rarity": "Common"
       },
       {
-        "location": "Cephalon Simaris, Naramon Transmute Core\n",
-        "type": "Naramon Transmute Core",
+        "location": "Cephalon Simaris",
+        "type": "Vazarin Transmute Core",
         "chance": 100,
         "rarity": "Common"
       },
       {
-        "location": "Cephalon Simaris, Vazarin Transmute Core\n",
-        "type": "Vazarin Transmute Core",
+        "location": "Cephalon Simaris",
+        "type": "Naramon Transmute Core",
         "chance": 100,
         "rarity": "Common"
       }
@@ -215687,7 +215813,7 @@
     "type": "Transmutation Mod",
     "drops": [
       {
-        "location": "Cephalon Simaris, Vazarin Transmute Core\n",
+        "location": "Cephalon Simaris",
         "type": "Vazarin Transmute Core",
         "chance": 100,
         "rarity": "Common"
@@ -224714,27 +224840,27 @@
     "levelStats": [
       {
         "stats": [
-          "Enemies explode on death, dealing 50 <DT_EXPLOSION_COLOR>Blast Damage (+10% Enemy Max Health) in a 1m radius."
+          "Enemies explode on death, dealing 50 <DT_EXPLOSION_COLOR>Blast Damage (+10% Enemy Max Health) in a 6m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 100 <DT_EXPLOSION_COLOR>Blast Damage (+20% Enemy Max Health) in a 2m radius."
+          "Enemies explode on death, dealing 100 <DT_EXPLOSION_COLOR>Blast Damage (+20% Enemy Max Health) in a 6m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 150 <DT_EXPLOSION_COLOR>Blast Damage (+30% Enemy Max Health) in a 3m radius."
+          "Enemies explode on death, dealing 150 <DT_EXPLOSION_COLOR>Blast Damage (+30% Enemy Max Health) in a 6m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 200 <DT_EXPLOSION_COLOR>Blast Damage (+40% Enemy Max Health) in a 4m radius."
+          "Enemies explode on death, dealing 200 <DT_EXPLOSION_COLOR>Blast Damage (+40% Enemy Max Health) in a 6m radius."
         ]
       },
       {
         "stats": [
-          "Enemies explode on death, dealing 250 <DT_EXPLOSION_COLOR>Blast Damage (+50% Enemy Max Health) in a 5m radius."
+          "Enemies explode on death, dealing 250 <DT_EXPLOSION_COLOR>Blast Damage (+50% Enemy Max Health) in a 6m radius."
         ]
       },
       {
