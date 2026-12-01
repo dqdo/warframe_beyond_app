@@ -79688,7 +79688,7 @@
     "transmutable": false,
     "masterable": false,
     "wikiaUrl": "https://wiki.warframe.com/w/Hysterical_Assault",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/HystericalAssaultMod.png?c65b8",
+    "wikiaThumbnail": "https://wiki.warframe.com/images/HystericalAssaultMod.png?99b48",
     "category": "Mods",
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -143807,7 +143807,19 @@
     "baseDrain": 4,
     "fusionLimit": 10,
     "compatName": "WARFRAME",
-    "type": "Warframe Mod"
+    "type": "Warframe Mod",
+    "introduced": {
+      "name": "TBA",
+      "url": "https://wiki.warframe.com/w/Upcoming_Features",
+      "aliases": [
+        "TBA",
+        "999",
+        "999.0",
+        "999.0.0"
+      ],
+      "parent": "0.0",
+      "date": "0000-00-00"
+    }
   },
   {
     "uniqueName": "/Lotus/Upgrades/Mods/Warframe/Expert/AvatarKnockdownResistanceModExpert",
@@ -186502,8 +186514,8 @@
     "tradable": true,
     "transmutable": false,
     "masterable": false,
-    "wikiaUrl": "https://wiki.warframe.com/w/Sonic_Siphon",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/SonicSiphonMod.png?a5b3b",
+    "wikiaUrl": "https://wiki.warframe.com/w/Sonic_Fracture",
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SonicFractureMod.png?e74f0",
     "category": "Mods",
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -186526,15 +186538,14 @@
       }
     ],
     "introduced": {
-      "name": "Update 44.0",
-      "url": "https://wiki.warframe.com/w/Update_44%3A_Iceblade_of_Narin",
+      "name": "Update 16.6",
+      "url": "https://wiki.warframe.com/w/Update_16%23Update_16.6",
       "aliases": [
-        "44",
-        "44.0",
-        "Iceblade of Narin"
+        "16.6.0",
+        "16.6"
       ],
-      "parent": "44.0",
-      "date": "2026-09-23"
+      "parent": "16.6",
+      "date": "2015-05-27"
     }
   },
   {
@@ -201495,7 +201506,7 @@
     "transmutable": false,
     "masterable": false,
     "wikiaUrl": "https://wiki.warframe.com/w/Swing_Line",
-    "wikiaThumbnail": "https://wiki.warframe.com/images/SwingLineMod.png?7591c",
+    "wikiaThumbnail": "https://wiki.warframe.com/images/SwingLineMod.png?6a655",
     "category": "Mods",
     "rarity": "Rare",
     "polarity": "zenurik",
